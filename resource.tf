@@ -3,5 +3,7 @@ resource "azurerm_resource_group" "name" {
     location = "eastus"
     tags = {
       department = "IT"
+      owner = "dev-env"
+      product = "vcube45"
     }
 }
